@@ -1,0 +1,6 @@
+Classifier,Accuracy,Precision,Recall,F1 Score,ROC-AUC,Specificity
+Decision Tree,0.933,0.933,0.933,0.933,0.95,0.933
+Random Forest,0.9,0.902,0.9,0.9,0.987,0.9
+SVM,0.967,0.97,0.967,0.967,0.997,0.967
+KNN,0.967,0.97,0.967,0.967,1.0,0.967
+XGBoost,0.933,0.933,0.933,0.933,0.965,0.933
